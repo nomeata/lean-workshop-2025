@@ -2,8 +2,8 @@
 # Library: container types
 
 The standard library offers a variety of container types,
-with a verified API systematically developed for consistency
-and completeness.
+with a verified API systematically developed for consistency,
+completeness and efficiency (e.g. mutable updates).
 -/
 
 import Std -- ← many goodies in here
@@ -41,3 +41,5 @@ variable {γ : α → Type}
 #check Std.ExtDTreeMap α γ
 
 end
+
+-- Reference: https://lean-lang.org/doc/reference/latest/Basic-Types/Maps-and-Sets/#maps
