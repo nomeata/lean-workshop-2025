@@ -23,6 +23,8 @@ theorem partial_proof : True ∧ True := by
     trivial -- remove the line
   · trivial
 
+-- Icon is configurable!
+
 /-
 ## Unknown identifier quick fix (Ctrl-.)
 -/

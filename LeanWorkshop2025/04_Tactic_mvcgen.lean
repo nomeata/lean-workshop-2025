@@ -19,15 +19,15 @@ def nodup (l : List Int) : Bool := Id.run do
   return true
 
 /-
-But verification is really hard and tedious, with  “monadic verification generation”
+But verification is really hard and tedious, without  “monadic verification generation”
 -/
 
 theorem nodup_correct (l : List Int) (h : nodup l = r) : r = true ↔ l.Nodup := by
   apply Id.of_wp_run_eq h
   mvcgen
-  case inv1 =>
-    exact Invariant.withEarlyReturn
+  invariants
+  · Invariant.withEarlyReturn
       (onReturn := fun ret seen => ⌜ret = false ∧ ¬l.Nodup⌝)
-      (onContinue := fun traversalState seen =>
-        ⌜(∀ x, x ∈ seen ↔ x ∈ traversalState.prefix) ∧ traversalState.prefix.Nodup⌝)
-  all_goals mleave; grind
+      (onContinue := fun xs seen =>
+        ⌜(∀ x, x ∈ seen ↔ x ∈ xs.prefix) ∧ xs.prefix.Nodup⌝)
+  with grind
