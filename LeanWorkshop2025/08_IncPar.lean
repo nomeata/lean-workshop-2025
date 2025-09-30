@@ -1,5 +1,5 @@
 /-
-# Incrementality and partiality
+# Incrementality and parallelism
 -/
 
 theorem three_truths : True ∧ True ∧ True := by
@@ -11,4 +11,9 @@ theorem three_truths : True ∧ True ∧ True := by
   · sleep 1000
     trivial
 
-theorem two_truths : True ∧ True := three_truths.2
+theorem two_truths : True ∧ True := by
+  constructor
+  · exact three_truths.1
+  · exact three_truths.1
+
+def unrelated := 1

@@ -1,7 +1,8 @@
 /-
 # Library: iterators
 
-Uniform abstraction for data that can be iterated over (possibly ad infinitum),
+Uniform abstraction for data that can be iterated over
+(possibly ad infinitum),
 with a focus on convenience and efficiency.
 -/
 

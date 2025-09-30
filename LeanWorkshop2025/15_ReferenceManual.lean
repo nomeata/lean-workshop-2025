@@ -6,7 +6,8 @@ So much to learn about -- finally there is a reference manual!
 
 * interactive
 * automatically checked and kept up-to-date
-* built using Verso, a Lean library to write documentation, blog posts, books, etc.
+* built using Verso, a Lean library to write
+  documentation, blog posts, books, etc.
 
 -/
 

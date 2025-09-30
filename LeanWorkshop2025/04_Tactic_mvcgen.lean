@@ -19,11 +19,13 @@ def nodup (l : List Int) : Bool := Id.run do
   return true
 
 /-
-But verification is really hard and tedious, without  “monadic verification generation”
+But verification is really hard and tedious,
+without  “monadic verification generation”
 -/
 
-theorem nodup_correct (l : List Int) (h : nodup l = r) : r = true ↔ l.Nodup := by
-  apply Id.of_wp_run_eq h
+theorem nodup_correct (h : nodup l = r) : r = true ↔ l.Nodup := by
+  unfold nodup at h
+  apply Id.of_wp_run_eq h; clear h
   mvcgen
   invariants
   · Invariant.withEarlyReturn

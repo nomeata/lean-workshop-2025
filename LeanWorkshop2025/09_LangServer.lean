@@ -2,7 +2,6 @@
 # Lots of language server and VSCode plugin features
 -/
 
-import Lean
 
 /-
 ## Inlay hints
@@ -20,7 +19,7 @@ theorem partial_proof : True ∧ True := by
   · skip
     skip
     skip
-    trivial -- remove the line
+    trivial
   · trivial
 
 -- Icon is configurable!

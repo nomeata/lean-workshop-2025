@@ -15,13 +15,13 @@ def v : S := { fieldA := 24 }
 
 #guard_msgs(drop error) in -- remove
 def List_all (xs : List Bool) : Bool :=
-  xs.foldl (ini := true) (fun acc x => acc && x)
+  xs.foldl (aintit := true) (fun acc x => acc && x)
 
 #guard_msgs(drop warning) in -- remove
 example : True := by simp [Nat.add_comm]
 
 /-
-## better error message in general
+## better error messages in general
 -/
 
 #guard_msgs(drop error) in -- remove

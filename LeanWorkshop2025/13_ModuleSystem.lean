@@ -7,7 +7,6 @@ Private declarations are properly private
   → better information hiding, more stable interfaces, better recompilation avoidance.
 -/
 
-
 module -- important keyword
 
 import Std.Data.HashSet
@@ -23,7 +22,7 @@ public theorem a_public_theorem (m : Std.HashSet String) : m = m := by rfl
 -- #print a_public_theorem
 -- #with_exporting #print a_public_theorem
 
--- for definitions, we also have `@[expose]
+-- for definitions, we also have `@[expose]`
 
 def a_private_def : Std.TreeSet String :=
   .insert {} "hello"

@@ -20,13 +20,14 @@ def f n := if n = 2025 then "yay" else "nay"
 
 theorem f_2025 : f 2025 = "yay" := by rfl
 
-example : f (1^3 + 2^3 + 3^3 + 4^3 + 5^3 + 6^3 + 7 ^3 + 8^3 + 9^3) = "yay" := by
+example : f (1^3 + 2^3 + 3^3 + 4^3 + 5^3 + 6^3 + 7^3 + 8^3 + 9^3) = "yay" := by
   sorry
 
 /- many variants to control the activating patterns -/
 
 /-
-Additionally, satellite solvers read from and write to the white board:
+Additionally, satellite solvers read from
+and write to the white board:
 * linear integer arithmetic (“cutsat”), subsuming omega
 * linear arithmetic (e.g. reals)
 * commutative rings and fields

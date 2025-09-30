@@ -7,8 +7,9 @@ def ack : Nat → Nat → Nat
   | n+1, 0 => ack n 1
   | n+1, m+1 => ack n (ack (n + 1) m)
 
+
 theorem ack_gt_n : n + m < ack n m := by
   fun_induction ack n m
-  · sorry
-  · sorry
-  · sorry
+  · simp
+  · simp [*]
+  · grind
