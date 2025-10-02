@@ -1,5 +1,5 @@
 /-
-# Tactics -- bvdecie
+# Tactics -- bv_decide
 -/
 
 import Std.Tactic.BVDecide
