@@ -10,6 +10,6 @@ def ack : Nat → Nat → Nat
 
 theorem ack_gt_n : n + m < ack n m := by
   fun_induction ack n m
-  · simp
-  · simp [*]
-  · grind
+  · sorry
+  · sorry
+  · sorry
